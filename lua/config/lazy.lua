@@ -25,5 +25,18 @@ require("lazy").setup({
     -- import your plugins
     { import = "plugins" },
   },
-  change_detection = { notify = false }
+  change_detection = { notify = false },
+  build = function() require("blink.cmp") end
+
+})
+
+vim.diagnostic.config({
+    virtual_text = {
+	spacing = 4,
+	prefix = "■", -- could be "●", "▎", ""
+    },
+    signs = true,
+    underline = false,
+    update_in_insert = true,
+    severity_sort = true,
 })

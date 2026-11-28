@@ -8,6 +8,6 @@ vim.api.nvim_set_hl(0, 'DiagnosticVirtualTextInfo', {fg = '#0055cc'})
 vim.api.nvim_set_hl(0, 'Cursor', {fg = '#216626'})
 
 -- //!\\ Careful with the comment colors 
--- vim.api.nvim_set_hl(0, 'Comment', {fg = '#C30C3C'})
+vim.api.nvim_set_hl(0, 'Comment', {fg = '#00AAAA'})
 -- vim.api.nvim_set_hl(0, '@comment', {fg = '#00cc99'})
 vim.api.nvim_set_hl(0, 'Todo', {fg = '#00cc99'})

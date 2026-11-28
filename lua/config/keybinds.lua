@@ -24,3 +24,13 @@ vim.keymap.set({"n", "i"}, "<C-t>", vim.cmd.ToggleTerm)
 -- CTRL + A|E in isert mode to go at beginning|end of line
 vim.keymap.set("i", "<C-a>", "<ESC>_i")
 vim.keymap.set("i", "<C-e>", "<ESC>$a")
+
+-- CTRL + C to copy selected text to clipboard
+vim.keymap.set("v", "<C-c>", "\"+y")
+
+-- LEADER + E to show error messages in floating box 
+local bufopts = { noremap = true, silent = true, buffer = bufnr }
+vim.keymap.set("n", "<leader>e", vim.diagnostic.open_float, bufopts)
+
+-- CTRL + ? to stop highlighting last searched pattern 
+vim.keymap.set("n", "<leader>?", vim.cmd.noh)
